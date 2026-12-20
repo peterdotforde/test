@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mountain Goat — coming soon</title>
+  <style>
+    :root {
+      --bg: #e4e4e4;        /* light grey page */
+      --far: #d0d0d0;       /* distant ridge (Kippure, Sugar Loaf) */
+      --near: #bdbdbd;      /* nearer Dublin hills */
+      --text: #4a4a4a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body { height: 100%; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .mountains {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 60vh;
+    }
+
+    h1 {
+      margin-top: 2.5rem;
+      padding: 0 1rem;
+      font-weight: 300;
+      font-size: clamp(1rem, 4.2vw, 3.5rem);
+      letter-spacing: 0.08em;
+      text-align: center;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <!-- Stylised silhouette of the Dublin Mountains as seen from the city,
+       west (left) to east (right). Not traced from elevation data. -->
+  <svg class="mountains" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax meet"
+       role="img" aria-label="Silhouette of the Dublin Mountains">
+    <!-- Far ridge: Seahan, Kippure (with TV mast), Great Sugar Loaf cone -->
+    <g fill="var(--far)" stroke="var(--far)">
+      <path stroke="none" d="
+        M0,300 L0,195
+        C50,188 110,160 170,148
+        C215,140 255,152 295,140
+        C320,128 345,112 370,108
+        L410,110
+        C450,116 500,140 560,150
+        C640,160 760,165 860,172
+        C930,176 990,180 1040,176
+        L1078,122 L1094,118 L1108,124
+        L1150,172
+        C1170,178 1190,182 1200,183
+        L1200,300 Z" />
+      <!-- Kippure mast -->
+      <line x1="388" y1="108" x2="388" y2="70" stroke-width="2" />
+    </g>
+
+    <!-- Near hills: Montpelier (Hellfire Club), Tibradden, Two Rock,
+         Three Rock (with masts), Ticknock, then down to Killiney Hill -->
+    <g fill="var(--near)" stroke="var(--near)">
+      <path stroke="none" d="
+        M0,300 L0,232
+        C70,228 150,214 215,206
+        C240,196 258,186 275,185
+        C292,185 305,196 335,200
+        C370,198 395,184 430,178
+        C470,170 520,150 565,146
+        C595,144 620,152 645,160
+        C665,165 680,166 700,166
+        C730,168 760,190 800,204
+        C850,220 920,232 975,236
+        C990,228 1005,224 1018,226
+        C1030,228 1040,236 1060,242
+        C1110,250 1160,254 1200,256
+        L1200,300 Z" />
+      <!-- Three Rock masts -->
+      <line x1="682" y1="166" x2="682" y2="128" stroke-width="2" />
+      <line x1="694" y1="166" x2="694" y2="136" stroke-width="2" />
+      <line x1="706" y1="167" x2="706" y2="140" stroke-width="2" />
+    </g>
+  </svg>
+
+  <h1>Mountain Goat coming soon</h1>
+</body>
+</html>
